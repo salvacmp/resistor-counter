@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Resistor Counter</string>
+    <string name="title_activity_main">Resistor Counter</string>
+    <string name="package_name">com.portbyte.resistorcounter</string>
+    <string name="custom_url_scheme">com.portbyte.resistorcounter</string>
+</resources>
